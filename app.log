@@ -1,0 +1,604 @@
+2026-07-05 21:58:12,374 INFO Episode simulation started.
+2026-07-05 22:05:20,572 INFO Episode simulation started.
+2026-07-05 22:06:12,267 INFO Simulation 1:
+2026-07-05 22:06:12,269 INFO True Sharpe: 0.15784341831538454
+2026-07-05 22:06:12,270 INFO Final true PnL: nan
+2026-07-05 22:06:12,270 INFO max abs inventory: 50.0
+2026-07-05 22:06:12,270 INFO inventory std: 15.23223468446609
+2026-07-05 22:06:12,270 INFO avg price drift: 0.03047641803652149, std: 6.277648105559798
+2026-07-05 22:06:12,271 INFO fill counts by trader type: {'ArbTrader': 5141, 'InfoTrader': 4219, 'MoTrader': 440, 'SemiRanTrader': 9992}
+2026-07-05 22:06:12,272 INFO realized pnl_5 by trader type: {'ArbTrader': -3.359931073970466, 'InfoTrader': -3.387576529795336, 'MoTrader': 8.175283257909113, 'SemiRanTrader': 6.183758149013299}
+2026-07-05 22:06:12,273 INFO realized pnl_5 by regime: {'high_vol': 2.5717458231250006, 'informed_heavy': 2.474603209615959, 'momentum': 3.168258406935047, 'normal': 2.347769212014185}
+2026-07-05 22:07:03,387 INFO Simulation 2:
+2026-07-05 22:07:03,389 INFO True Sharpe: 0.1891652088642195
+2026-07-05 22:07:03,389 INFO Final true PnL: nan
+2026-07-05 22:07:03,389 INFO max abs inventory: 80.0
+2026-07-05 22:07:03,389 INFO inventory std: 21.218565643963807
+2026-07-05 22:07:03,389 INFO avg price drift: 2.181223556800365, std: 9.720941181043429
+2026-07-05 22:07:03,390 INFO fill counts by trader type: {'ArbTrader': 5116, 'InfoTrader': 4720, 'MoTrader': 3201, 'SemiRanTrader': 9515}
+2026-07-05 22:07:03,391 INFO realized pnl_5 by trader type: {'ArbTrader': -5.178785617318961, 'InfoTrader': -3.424057937602231, 'MoTrader': 8.265138015435364, 'SemiRanTrader': 6.383434445102821}
+2026-07-05 22:07:03,392 INFO realized pnl_5 by regime: {'high_vol': 3.3550187282561055, 'informed_heavy': 2.322844736361718, 'momentum': 2.1024029155072643, 'normal': 2.3272209112132276}
+2026-07-05 22:07:56,208 INFO Simulation 3:
+2026-07-05 22:07:56,210 INFO True Sharpe: 0.23058306899955483
+2026-07-05 22:07:56,210 INFO Final true PnL: nan
+2026-07-05 22:07:56,210 INFO max abs inventory: 76.0
+2026-07-05 22:07:56,210 INFO inventory std: 27.339286593121955
+2026-07-05 22:07:56,210 INFO avg price drift: 2.5771396888009557, std: 8.716991110543674
+2026-07-05 22:07:56,211 INFO fill counts by trader type: {'ArbTrader': 3899, 'InfoTrader': 6204, 'MoTrader': 1324, 'SemiRanTrader': 10599}
+2026-07-05 22:07:56,212 INFO realized pnl_5 by trader type: {'ArbTrader': -3.7124100101524684, 'InfoTrader': -3.344028666894786, 'MoTrader': 10.46587542175412, 'SemiRanTrader': 7.070081131485643}
+2026-07-05 22:07:56,213 INFO realized pnl_5 by regime: {'high_vol': 2.9638880427646925, 'informed_heavy': 2.5557474114727277, 'momentum': 2.966979215255431, 'normal': 2.050528854506478}
+2026-07-05 22:08:46,870 INFO Simulation 4:
+2026-07-05 22:08:46,873 INFO True Sharpe: 0.16795997992721814
+2026-07-05 22:08:46,873 INFO Final true PnL: nan
+2026-07-05 22:08:46,873 INFO max abs inventory: 63.0
+2026-07-05 22:08:46,873 INFO inventory std: 16.842263741409777
+2026-07-05 22:08:46,873 INFO avg price drift: -0.25572819619347154, std: 8.730567585645057
+2026-07-05 22:08:46,874 INFO fill counts by trader type: {'ArbTrader': 4990, 'InfoTrader': 4772, 'MoTrader': 2926, 'SemiRanTrader': 9466}
+2026-07-05 22:08:46,875 INFO realized pnl_5 by trader type: {'ArbTrader': -4.655657919555148, 'InfoTrader': -3.5956847810549073, 'MoTrader': 8.378476613168923, 'SemiRanTrader': 5.932140715142948}
+2026-07-05 22:08:46,876 INFO realized pnl_5 by regime: {'high_vol': 2.4095663469292505, 'informed_heavy': 2.1603230300940632, 'momentum': 2.646783736034701, 'normal': 2.028270893477708}
+2026-07-05 22:09:37,476 INFO Simulation 5:
+2026-07-05 22:09:37,478 INFO True Sharpe: 0.15078878565569223
+2026-07-05 22:09:37,478 INFO Final true PnL: nan
+2026-07-05 22:09:37,478 INFO max abs inventory: 66.0
+2026-07-05 22:09:37,478 INFO inventory std: 20.509907031757965
+2026-07-05 22:09:37,478 INFO avg price drift: -1.9184902572241103, std: 10.109305199859543
+2026-07-05 22:09:37,479 INFO fill counts by trader type: {'ArbTrader': 5350, 'InfoTrader': 4034, 'MoTrader': 3522, 'SemiRanTrader': 8535}
+2026-07-05 22:09:37,480 INFO realized pnl_5 by trader type: {'ArbTrader': -5.603330994214556, 'InfoTrader': -3.838681678842861, 'MoTrader': 8.502640214637738, 'SemiRanTrader': 6.9685019650371585}
+2026-07-05 22:09:37,481 INFO realized pnl_5 by regime: {'high_vol': 2.4137435034680395, 'informed_heavy': 2.788870263619044, 'momentum': 2.702454135739738, 'normal': 2.736902217099037}
+2026-07-05 22:10:28,826 INFO Simulation 6:
+2026-07-05 22:10:28,829 INFO True Sharpe: 0.16878065252148958
+2026-07-05 22:10:28,829 INFO Final true PnL: nan
+2026-07-05 22:10:28,829 INFO max abs inventory: 65.0
+2026-07-05 22:10:28,829 INFO inventory std: 18.267570728642806
+2026-07-05 22:10:28,829 INFO avg price drift: 0.7117529591950656, std: 8.35326529592217
+2026-07-05 22:10:28,830 INFO fill counts by trader type: {'ArbTrader': 5220, 'InfoTrader': 4439, 'MoTrader': 2815, 'SemiRanTrader': 9365}
+2026-07-05 22:10:28,831 INFO realized pnl_5 by trader type: {'ArbTrader': -4.569585712460911, 'InfoTrader': -3.602812328777704, 'MoTrader': 8.57273352194866, 'SemiRanTrader': 6.306300408346436}
+2026-07-05 22:10:28,832 INFO realized pnl_5 by regime: {'high_vol': 2.050840094877379, 'informed_heavy': 2.288069473237435, 'momentum': 3.153892507786111, 'normal': 2.4475685686692654}
+2026-07-05 22:11:20,227 INFO Simulation 7:
+2026-07-05 22:11:20,229 INFO True Sharpe: 0.18544691175877379
+2026-07-05 22:11:20,229 INFO Final true PnL: nan
+2026-07-05 22:11:20,229 INFO max abs inventory: 80.0
+2026-07-05 22:11:20,229 INFO inventory std: 28.40295771287413
+2026-07-05 22:11:20,230 INFO avg price drift: 2.7158061531632454, std: 14.326217942254107
+2026-07-05 22:11:20,230 INFO fill counts by trader type: {'ArbTrader': 4885, 'InfoTrader': 5159, 'MoTrader': 3762, 'SemiRanTrader': 8963}
+2026-07-05 22:11:20,232 INFO realized pnl_5 by trader type: {'ArbTrader': -7.18850848660085, 'InfoTrader': -3.845345253852077, 'MoTrader': 10.11163051945467, 'SemiRanTrader': 7.4126643516343025}
+2026-07-05 22:11:20,233 INFO realized pnl_5 by regime: {'high_vol': 2.285922695975436, 'informed_heavy': 2.920431073728498, 'momentum': 1.4238596150607805, 'normal': 2.21445167969986}
+2026-07-05 22:12:11,628 INFO Simulation 8:
+2026-07-05 22:12:11,630 INFO True Sharpe: 0.17160756192035592
+2026-07-05 22:12:11,630 INFO Final true PnL: nan
+2026-07-05 22:12:11,630 INFO max abs inventory: 71.0
+2026-07-05 22:12:11,630 INFO inventory std: 25.049308334866144
+2026-07-05 22:12:11,630 INFO avg price drift: -0.8597179801878265, std: 12.382497081943814
+2026-07-05 22:12:11,631 INFO fill counts by trader type: {'ArbTrader': 4991, 'InfoTrader': 4952, 'MoTrader': 3509, 'SemiRanTrader': 9329}
+2026-07-05 22:12:11,632 INFO realized pnl_5 by trader type: {'ArbTrader': -6.5940010653788095, 'InfoTrader': -4.078378490138814, 'MoTrader': 10.359509280643483, 'SemiRanTrader': 6.795514792203552}
+2026-07-05 22:12:11,633 INFO realized pnl_5 by regime: {'high_vol': 2.693551627685116, 'informed_heavy': 2.323911665490673, 'momentum': 2.6891862965217586, 'normal': 2.478183768574205}
+2026-07-05 22:13:02,774 INFO Simulation 9:
+2026-07-05 22:13:02,776 INFO True Sharpe: 0.14893918536786327
+2026-07-05 22:13:02,776 INFO Final true PnL: nan
+2026-07-05 22:13:02,776 INFO max abs inventory: 78.0
+2026-07-05 22:13:02,776 INFO inventory std: 18.377847835121905
+2026-07-05 22:13:02,776 INFO avg price drift: 0.2543391216596027, std: 9.9268973822175
+2026-07-05 22:13:02,777 INFO fill counts by trader type: {'ArbTrader': 5227, 'InfoTrader': 4220, 'MoTrader': 1835, 'SemiRanTrader': 9444}
+2026-07-05 22:13:02,778 INFO realized pnl_5 by trader type: {'ArbTrader': -4.626323714225602, 'InfoTrader': -3.835420034465195, 'MoTrader': 8.510391772079869, 'SemiRanTrader': 6.427998637671533}
+2026-07-05 22:13:02,779 INFO realized pnl_5 by regime: {'high_vol': 2.2901334439836964, 'informed_heavy': 2.6413405986656704, 'momentum': 1.917261077339647, 'normal': 2.527621489475107}
+2026-07-05 22:13:53,345 INFO Simulation 10:
+2026-07-05 22:13:53,347 INFO True Sharpe: 0.14715253258747807
+2026-07-05 22:13:53,347 INFO Final true PnL: nan
+2026-07-05 22:13:53,347 INFO max abs inventory: 40.0
+2026-07-05 22:13:53,347 INFO inventory std: 11.407601893557812
+2026-07-05 22:13:53,348 INFO avg price drift: -0.1356412752146981, std: 6.138140952750946
+2026-07-05 22:13:53,348 INFO fill counts by trader type: {'ArbTrader': 5025, 'InfoTrader': 4079, 'MoTrader': 223, 'SemiRanTrader': 10005}
+2026-07-05 22:13:53,350 INFO realized pnl_5 by trader type: {'ArbTrader': -3.469249463503665, 'InfoTrader': -3.7286016908998665, 'MoTrader': 7.337378245557902, 'SemiRanTrader': 5.910411975234767}
+2026-07-05 22:13:53,351 INFO realized pnl_5 by regime: {'high_vol': 2.2747149856832682, 'informed_heavy': 1.8646541236578653, 'normal': 2.4554718125749293}
+2026-07-05 22:14:43,963 INFO Simulation 11:
+2026-07-05 22:14:43,965 INFO True Sharpe: 0.21221386017335908
+2026-07-05 22:14:43,965 INFO Final true PnL: nan
+2026-07-05 22:14:43,965 INFO max abs inventory: 38.0
+2026-07-05 22:14:43,965 INFO inventory std: 13.273616734329758
+2026-07-05 22:14:43,966 INFO avg price drift: 0.5630768315974894, std: 5.798044492751245
+2026-07-05 22:14:43,966 INFO fill counts by trader type: {'ArbTrader': 4347, 'InfoTrader': 5361, 'MoTrader': 233, 'SemiRanTrader': 10734}
+2026-07-05 22:14:43,968 INFO realized pnl_5 by trader type: {'ArbTrader': -2.860029341989495, 'InfoTrader': -3.144159532044676, 'MoTrader': 6.615949486467117, 'SemiRanTrader': 6.041136182432139}
+2026-07-05 22:14:43,969 INFO realized pnl_5 by regime: {'high_vol': 2.791769378219474, 'informed_heavy': 2.150021047122606, 'normal': 2.52230766705749}
+2026-07-05 22:15:35,059 INFO Simulation 12:
+2026-07-05 22:15:35,061 INFO True Sharpe: 0.21480571471713727
+2026-07-05 22:15:35,061 INFO Final true PnL: nan
+2026-07-05 22:15:35,061 INFO max abs inventory: 65.0
+2026-07-05 22:15:35,061 INFO inventory std: 13.596631912354766
+2026-07-05 22:15:35,061 INFO avg price drift: -0.7580556473093519, std: 6.491568245426969
+2026-07-05 22:15:35,062 INFO fill counts by trader type: {'ArbTrader': 4289, 'InfoTrader': 6036, 'MoTrader': 893, 'SemiRanTrader': 10934}
+2026-07-05 22:15:35,063 INFO realized pnl_5 by trader type: {'ArbTrader': -3.281622865016772, 'InfoTrader': -2.9997153193998396, 'MoTrader': 9.024803142659447, 'SemiRanTrader': 5.860221284780737}
+2026-07-05 22:15:35,064 INFO realized pnl_5 by regime: {'high_vol': 2.24039376585543, 'informed_heavy': 2.117403160846638, 'momentum': 3.6222080684311453, 'normal': 2.1044166388251275}
+2026-07-05 22:16:27,813 INFO Simulation 13:
+2026-07-05 22:16:27,815 INFO True Sharpe: 0.20965758047245503
+2026-07-05 22:16:27,815 INFO Final true PnL: nan
+2026-07-05 22:16:27,816 INFO max abs inventory: 64.0
+2026-07-05 22:16:27,816 INFO inventory std: 17.60680433082976
+2026-07-05 22:16:27,816 INFO avg price drift: 0.04868205281215064, std: 7.1900730847064205
+2026-07-05 22:16:27,817 INFO fill counts by trader type: {'ArbTrader': 4498, 'InfoTrader': 5751, 'MoTrader': 1997, 'SemiRanTrader': 10402}
+2026-07-05 22:16:27,818 INFO realized pnl_5 by trader type: {'ArbTrader': -3.7103697161429037, 'InfoTrader': -3.0855465054452655, 'MoTrader': 8.063577153048865, 'SemiRanTrader': 6.156850042464025}
+2026-07-05 22:16:27,819 INFO realized pnl_5 by regime: {'high_vol': 2.3747933947857356, 'informed_heavy': 2.301362692250251, 'momentum': 3.020434987446235, 'normal': 2.5279300578342694}
+2026-07-05 22:17:18,425 INFO Simulation 14:
+2026-07-05 22:17:18,427 INFO True Sharpe: 0.17007450827536416
+2026-07-05 22:17:18,427 INFO Final true PnL: nan
+2026-07-05 22:17:18,428 INFO max abs inventory: 81.0
+2026-07-05 22:17:18,428 INFO inventory std: 34.20878929680916
+2026-07-05 22:17:18,428 INFO avg price drift: -6.607127249997641, std: 15.670634108978701
+2026-07-05 22:17:18,429 INFO fill counts by trader type: {'ArbTrader': 4859, 'InfoTrader': 4137, 'MoTrader': 4357, 'SemiRanTrader': 7902}
+2026-07-05 22:17:18,430 INFO realized pnl_5 by trader type: {'ArbTrader': -8.089020980949288, 'InfoTrader': -4.717217740957589, 'MoTrader': 9.637778956227361, 'SemiRanTrader': 8.159233644283548}
+2026-07-05 22:17:18,431 INFO realized pnl_5 by regime: {'high_vol': 2.285257887426017, 'informed_heavy': 2.9864688537472066, 'momentum': 1.5873030021716448, 'normal': 2.949124805596173}
+2026-07-05 22:17:38,873 INFO Episode simulation started.
+2026-07-05 22:19:02,462 INFO Episode simulation started.
+2026-07-05 22:21:26,111 INFO v2 Simulation 1:
+2026-07-05 22:21:26,112 INFO True Sharpe: 0.15784341831538454
+2026-07-05 22:25:52,579 INFO Final true PnL: 22043.486561086567
+2026-07-05 22:27:09,990 INFO Final true PnL: nan
+2026-07-05 22:27:10,317 INFO max abs inventory: 50.0
+2026-07-05 22:27:10,746 INFO inventory std: 15.23223468446609
+2026-07-05 22:27:11,337 INFO avg price drift: 0.03047641803652149, std: 6.277648105559798
+2026-07-05 22:27:11,881 INFO fill counts by trader type: {'ArbTrader': 5141, 'InfoTrader': 4219, 'MoTrader': 440, 'SemiRanTrader': 9992}
+2026-07-05 22:27:12,422 INFO realized pnl_5 by trader type: {'ArbTrader': -3.359931073970466, 'InfoTrader': -3.387576529795336, 'MoTrader': 8.175283257909113, 'SemiRanTrader': 6.183758149013299}
+2026-07-05 22:27:15,764 INFO realized pnl_5 by regime: {'high_vol': 2.5717458231250006, 'informed_heavy': 2.474603209615959, 'momentum': 3.168258406935047, 'normal': 2.347769212014185}
+2026-07-05 22:39:51,883 INFO Episode simulation started.
+2026-07-05 22:40:27,568 INFO v1 Simulation 1:
+2026-07-05 22:40:27,569 INFO True Sharpe: -0.00012801720902331227
+2026-07-05 22:40:27,569 INFO Final true PnL: 1680.2205667565286
+2026-07-05 22:40:27,569 INFO max abs inventory: 82.0
+2026-07-05 22:40:27,570 INFO inventory std: 10.353825620972232
+2026-07-05 22:40:27,570 INFO avg price drift: -43.55767225000067, std: 16.28857854683194
+2026-07-05 22:40:27,574 INFO fill counts by trader type: {'ArbTrader': 348, 'InfoTrader': 205, 'MoTrader': 722, 'SemiRanTrader': 387}
+2026-07-05 22:40:27,575 INFO realized pnl_5 by trader type: {'ArbTrader': -37.305834813949076, 'InfoTrader': -45.16565625071904, 'MoTrader': -0.39017958362380134, 'SemiRanTrader': 6.091750530585922})
+2026-07-05 22:40:27,576 INFO realized pnl_5 by regime: {'informed_heavy': -44.7034794677809, 'momentum': -25.264964757556733}
+2026-07-05 22:41:09,244 INFO v1 Simulation 2:
+2026-07-05 22:41:09,244 INFO True Sharpe: 0.10743017057496819
+2026-07-05 22:41:09,244 INFO Final true PnL: 26037.92888289447
+2026-07-05 22:41:09,244 INFO max abs inventory: 81.0
+2026-07-05 22:41:09,244 INFO inventory std: 63.02518277445631
+2026-07-05 22:41:09,245 INFO avg price drift: 0.7276729999996231, std: 13.370198087155096
+2026-07-05 22:41:09,245 INFO fill counts by trader type: {'ArbTrader': 1985, 'InfoTrader': 2535, 'MoTrader': 299, 'SemiRanTrader': 6759}
+2026-07-05 22:41:09,246 INFO realized pnl_5 by trader type: {'ArbTrader': -7.133688607356871, 'InfoTrader': -6.351405559640875, 'MoTrader': 0.6396395912080902, 'SemiRanTrader': 5.148326911713496})
+2026-07-05 22:41:09,247 INFO realized pnl_5 by regime: {'high_vol': -3.1183519178483023, 'informed_heavy': -0.9808443282028411, 'normal': 0.7053121380853236}
+2026-07-05 22:41:53,073 INFO v1 Simulation 3:
+2026-07-05 22:41:53,073 INFO True Sharpe: 0.11155226637343911
+2026-07-05 22:41:53,074 INFO Final true PnL: 33253.731467406906
+2026-07-05 22:41:53,074 INFO max abs inventory: 82.0
+2026-07-05 22:41:53,074 INFO inventory std: 60.38879207269508
+2026-07-05 22:41:53,074 INFO avg price drift: -3.0001807499999495, std: 10.692355153570299
+2026-07-05 22:41:53,075 INFO fill counts by trader type: {'ArbTrader': 2321, 'InfoTrader': 3303, 'MoTrader': 1617, 'SemiRanTrader': 6863}
+2026-07-05 22:41:53,078 INFO realized pnl_5 by trader type: {'ArbTrader': -5.3768016619434436, 'InfoTrader': -5.398860865003442, 'MoTrader': 1.3139011971207408, 'SemiRanTrader': 5.440296944043829})
+2026-07-05 22:41:53,080 INFO realized pnl_5 by regime: {'high_vol': -1.8907700058490733, 'informed_heavy': -1.2555015178326783, 'momentum': -0.5764563099399607, 'normal': 2.156903010710301}
+2026-07-05 22:42:32,405 INFO v1 Simulation 4:
+2026-07-05 22:42:32,405 INFO True Sharpe: 0.04680106802072522
+2026-07-05 22:42:32,405 INFO Final true PnL: 16005.135456858814
+2026-07-05 22:42:32,405 INFO max abs inventory: 81.0
+2026-07-05 22:42:32,406 INFO inventory std: 68.68883758311206
+2026-07-05 22:42:32,406 INFO avg price drift: 13.093978749999678, std: 20.930520959944957
+2026-07-05 22:42:32,406 INFO fill counts by trader type: {'ArbTrader': 1432, 'InfoTrader': 1595, 'MoTrader': 163, 'SemiRanTrader': 3659}
+2026-07-05 22:42:32,407 INFO realized pnl_5 by trader type: {'ArbTrader': -15.097901997763804, 'InfoTrader': -13.002332440406057, 'MoTrader': 1.8352990515544765, 'SemiRanTrader': 6.049549701248178})
+2026-07-05 22:42:32,408 INFO realized pnl_5 by regime: {'high_vol': -13.189382612596415, 'informed_heavy': -6.120349728197622, 'normal': -3.288836637416377}
+2026-07-05 22:43:09,563 INFO v1 Simulation 5:
+2026-07-05 22:43:09,563 INFO True Sharpe: -0.010968026981837659
+2026-07-05 22:43:09,564 INFO Final true PnL: -6079.066550658361
+2026-07-05 22:43:09,564 INFO max abs inventory: 81.0
+2026-07-05 22:43:09,564 INFO inventory std: 6.874246542963574
+2026-07-05 22:43:09,564 INFO avg price drift: -67.46955800000023, std: 25.310628174064394
+2026-07-05 22:43:09,565 INFO fill counts by trader type: {'ArbTrader': 88, 'InfoTrader': 213, 'MoTrader': 1, 'SemiRanTrader': 294}
+2026-07-05 22:43:09,566 INFO realized pnl_5 by trader type: {'ArbTrader': -61.67288396337085, 'InfoTrader': -53.70142398198868, 'MoTrader': -0.6506927791621462, 'SemiRanTrader': 7.213126499679457})
+2026-07-05 22:43:09,567 INFO realized pnl_5 by regime: {'high_vol': -56.2159000000003, 'informed_heavy': -50.11036044324452, 'momentum': -83.74967852684179, 'normal': -66.33476804123725}
+2026-07-05 22:43:48,279 INFO v1 Simulation 6:
+2026-07-05 22:43:48,279 INFO True Sharpe: 0.01684951992823932
+2026-07-05 22:43:48,280 INFO Final true PnL: 8273.043965996083
+2026-07-05 22:43:48,280 INFO max abs inventory: 82.0
+2026-07-05 22:43:48,280 INFO inventory std: 73.52426339698476
+2026-07-05 22:43:48,280 INFO avg price drift: -8.00870224999999, std: 23.84266318923461
+2026-07-05 22:43:48,281 INFO fill counts by trader type: {'ArbTrader': 843, 'InfoTrader': 763, 'MoTrader': 103, 'SemiRanTrader': 2223}
+2026-07-05 22:43:48,282 INFO realized pnl_5 by trader type: {'ArbTrader': -16.88653275291069, 'InfoTrader': -20.039953169848, 'MoTrader': -0.3153899544029225, 'SemiRanTrader': 5.119312266489639})
+2026-07-05 22:43:48,283 INFO realized pnl_5 by regime: {'high_vol': -3.0330959454157007, 'informed_heavy': -19.589566315201566, 'normal': -8.616313023477275}
+2026-07-05 22:44:26,463 INFO v1 Simulation 7:
+2026-07-05 22:44:26,464 INFO True Sharpe: -0.005660628438496409
+2026-07-05 22:44:26,464 INFO Final true PnL: -1320.0062302788574
+2026-07-05 22:44:26,464 INFO max abs inventory: 81.0
+2026-07-05 22:44:26,464 INFO inventory std: 9.617779830663252
+2026-07-05 22:44:26,464 INFO avg price drift: 34.00484950000082, std: 19.842788062068472
+2026-07-05 22:44:26,465 INFO fill counts by trader type: {'ArbTrader': 285, 'InfoTrader': 499, 'MoTrader': 36, 'SemiRanTrader': 1306}
+2026-07-05 22:44:26,466 INFO realized pnl_5 by trader type: {'ArbTrader': -28.799568330027395, 'InfoTrader': -31.803752825525404, 'MoTrader': 1.231807205044195, 'SemiRanTrader': 6.167145096670883})
+2026-07-05 22:44:26,467 INFO realized pnl_5 by regime: {'high_vol': -24.33777777777898, 'informed_heavy': -28.051782727417308, 'momentum': -34.73894736842229, 'normal': -15.29135594181563}
+2026-07-05 22:45:08,663 INFO v1 Simulation 8:
+2026-07-05 22:45:08,664 INFO True Sharpe: 0.12845434169895545
+2026-07-05 22:45:08,664 INFO Final true PnL: 26129.621034061332
+2026-07-05 22:45:08,664 INFO max abs inventory: 82.0
+2026-07-05 22:45:08,664 INFO inventory std: 63.63876464611355
+2026-07-05 22:45:08,665 INFO avg price drift: -9.131163750000123, std: 24.946751383256913
+2026-07-05 22:45:08,665 INFO fill counts by trader type: {'ArbTrader': 1608, 'InfoTrader': 3085, 'MoTrader': 1420, 'SemiRanTrader': 6741}
+2026-07-05 22:45:08,667 INFO realized pnl_5 by trader type: {'ArbTrader': -15.14485517965559, 'InfoTrader': -9.567782522907228, 'MoTrader': 1.9290608909407931, 'SemiRanTrader': 4.99280272064432})
+2026-07-05 22:45:08,668 INFO realized pnl_5 by regime: {'high_vol': -33.557193408454964, 'informed_heavy': -2.8431197035052733, 'momentum': -5.7257141719236815, 'normal': 3.2038235294117707}
+2026-07-05 22:45:48,677 INFO v1 Simulation 9:
+2026-07-05 22:45:48,677 INFO True Sharpe: 0.060242457580045435
+2026-07-05 22:45:48,677 INFO Final true PnL: 15498.641185264743
+2026-07-05 22:45:48,678 INFO max abs inventory: 82.0
+2026-07-05 22:45:48,678 INFO inventory std: 62.00103138634632
+2026-07-05 22:45:48,679 INFO avg price drift: -16.78076675000023, std: 20.9942260833037
+2026-07-05 22:45:48,679 INFO fill counts by trader type: {'ArbTrader': 1645, 'InfoTrader': 686, 'MoTrader': 2963, 'SemiRanTrader': 2238}
+2026-07-05 22:45:48,680 INFO realized pnl_5 by trader type: {'ArbTrader': -18.18053071752328, 'InfoTrader': -21.769945014102987, 'MoTrader': 1.9834695625787835, 'SemiRanTrader': 6.133100143229262})
+2026-07-05 22:45:48,681 INFO realized pnl_5 by regime: {'high_vol': -6.24671513859799, 'informed_heavy': -21.18495493365025, 'momentum': -3.8791847357283653, 'normal': -11.687795367164354}
+2026-07-05 22:46:28,015 INFO v1 Simulation 10:
+2026-07-05 22:46:28,015 INFO True Sharpe: 0.025356974101926714
+2026-07-05 22:46:28,015 INFO Final true PnL: 6859.745998019658
+2026-07-05 22:46:28,015 INFO max abs inventory: 82.0
+2026-07-05 22:46:28,015 INFO inventory std: 20.9711393598773
+2026-07-05 22:46:28,016 INFO avg price drift: -23.076236250000946, std: 13.275890468216765
+2026-07-05 22:46:28,016 INFO fill counts by trader type: {'ArbTrader': 872, 'InfoTrader': 997, 'MoTrader': 304, 'SemiRanTrader': 2307}
+2026-07-05 22:46:28,017 INFO realized pnl_5 by trader type: {'ArbTrader': -18.3368940197147, 'InfoTrader': -19.63909548030905, 'MoTrader': 0.552804333635705, 'SemiRanTrader': 5.896191256764847})
+2026-07-05 22:46:28,018 INFO realized pnl_5 by regime: {'high_vol': -10.276153000350046, 'informed_heavy': -15.760388844054784, 'momentum': -19.032215348555447, 'normal': -6.936732163565275}
+2026-07-05 22:47:18,656 INFO v2 Simulation 1:
+2026-07-05 22:47:18,656 INFO True Sharpe: 0.1478833073247402
+2026-07-05 22:47:18,657 INFO Final true PnL: 20188.898078378974
+2026-07-05 22:47:18,657 INFO max abs inventory: 81.0
+2026-07-05 22:47:18,657 INFO inventory std: 30.83884982800313
+2026-07-05 22:47:18,657 INFO avg price drift: -16.389106537382432, std: 26.667586642623043
+2026-07-05 22:47:18,658 INFO fill counts by trader type: {'ArbTrader': 6164, 'InfoTrader': 3662, 'MoTrader': 10960, 'SemiRanTrader': 5841}
+2026-07-05 22:47:18,659 INFO realized pnl_5 by trader type: {'ArbTrader': -19.704572102784255, 'InfoTrader': -7.726327233561003, 'MoTrader': 10.463128667609178, 'SemiRanTrader': 7.173002460594543})
+2026-07-05 22:47:18,660 INFO realized pnl_5 by regime: {'informed_heavy': 2.0971651920572594, 'momentum': -0.3849156753250401}
+2026-07-05 22:48:10,231 INFO v2 Simulation 2:
+2026-07-05 22:48:10,231 INFO True Sharpe: 0.17939277485405078
+2026-07-05 22:48:10,231 INFO Final true PnL: 25568.195231829683
+2026-07-05 22:48:10,231 INFO max abs inventory: 46.0
+2026-07-05 22:48:10,231 INFO inventory std: 15.09289397548212
+2026-07-05 22:48:10,232 INFO avg price drift: -0.2004397900224821, std: 5.802045049715045
+2026-07-05 22:48:10,232 INFO fill counts by trader type: {'ArbTrader': 4558, 'InfoTrader': 5354, 'MoTrader': 256, 'SemiRanTrader': 10648}
+2026-07-05 22:48:10,233 INFO realized pnl_5 by trader type: {'ArbTrader': -2.982488903541665, 'InfoTrader': -3.3200779446239728, 'MoTrader': 7.356309254211244, 'SemiRanTrader': 6.085088587086056})
+2026-07-05 22:48:10,234 INFO realized pnl_5 by regime: {'high_vol': 2.501378641228207, 'informed_heavy': 2.1781787715444945, 'normal': 2.5012210815254807}
+2026-07-05 22:49:04,281 INFO v2 Simulation 3:
+2026-07-05 22:49:04,282 INFO True Sharpe: 0.21959122916059778
+2026-07-05 22:49:04,282 INFO Final true PnL: 32950.92143182692
+2026-07-05 22:49:04,282 INFO max abs inventory: 69.0
+2026-07-05 22:49:04,282 INFO inventory std: 17.22362491157104
+2026-07-05 22:49:04,282 INFO avg price drift: -0.5760486279641069, std: 7.623395523415661
+2026-07-05 22:49:04,283 INFO fill counts by trader type: {'ArbTrader': 4346, 'InfoTrader': 6420, 'MoTrader': 2409, 'SemiRanTrader': 10639}
+2026-07-05 22:49:04,284 INFO realized pnl_5 by trader type: {'ArbTrader': -3.8704275280800666, 'InfoTrader': -3.1812960693155317, 'MoTrader': 8.448660085700938, 'SemiRanTrader': 6.060181864240952})
+2026-07-05 22:49:04,286 INFO realized pnl_5 by regime: {'high_vol': 2.132627968901541, 'informed_heavy': 2.188059868071819, 'momentum': 2.9771027667626586, 'normal': 2.206362972410744}
+2026-07-05 22:49:55,512 INFO v2 Simulation 4:
+2026-07-05 22:49:55,512 INFO True Sharpe: 0.16106280060640554
+2026-07-05 22:49:55,513 INFO Final true PnL: 23297.61836281969
+2026-07-05 22:49:55,513 INFO max abs inventory: 61.0
+2026-07-05 22:49:55,513 INFO inventory std: 15.631854670894135
+2026-07-05 22:49:55,513 INFO avg price drift: -0.3434017761189094, std: 7.121565070462398
+2026-07-05 22:49:55,514 INFO fill counts by trader type: {'ArbTrader': 4670, 'InfoTrader': 4854, 'MoTrader': 756, 'SemiRanTrader': 10167}
+2026-07-05 22:49:55,515 INFO realized pnl_5 by trader type: {'ArbTrader': -3.7180737048290236, 'InfoTrader': -3.578602159789108, 'MoTrader': 9.848642408744979, 'SemiRanTrader': 6.0849761329300485})
+2026-07-05 22:49:55,516 INFO realized pnl_5 by regime: {'high_vol': 2.4556635981521833, 'informed_heavy': 2.2516689687863507, 'momentum': 1.9944824194699065, 'normal': 2.376354007215699}
+2026-07-05 22:50:47,919 INFO v2 Simulation 5:
+2026-07-05 22:50:47,919 INFO True Sharpe: 0.18847798084468198
+2026-07-05 22:50:47,919 INFO Final true PnL: 28199.515105515064
+2026-07-05 22:50:47,919 INFO max abs inventory: 80.0
+2026-07-05 22:50:47,920 INFO inventory std: 21.94567020521188
+2026-07-05 22:50:47,920 INFO avg price drift: 3.143731873211669, std: 13.006604009008827
+2026-07-05 22:50:47,921 INFO fill counts by trader type: {'ArbTrader': 5145, 'InfoTrader': 4986, 'MoTrader': 4673, 'SemiRanTrader': 9181}
+2026-07-05 22:50:47,922 INFO realized pnl_5 by trader type: {'ArbTrader': -7.202894042310121, 'InfoTrader': -4.0311472584234584, 'MoTrader': 9.71545637678449, 'SemiRanTrader': 6.434523654178659})
+2026-07-05 22:50:47,923 INFO realized pnl_5 by regime: {'high_vol': 2.248412162011875, 'informed_heavy': 2.2869332959197846, 'momentum': 2.6327952508603714, 'normal': 2.462755863153197}
+2026-07-05 22:51:40,601 INFO v2 Simulation 6:
+2026-07-05 22:51:40,601 INFO True Sharpe: 0.19930636319607492
+2026-07-05 22:51:40,602 INFO Final true PnL: 29645.818245618982
+2026-07-05 22:51:40,602 INFO max abs inventory: 46.0
+2026-07-05 22:51:40,602 INFO inventory std: 14.133543010024004
+2026-07-05 22:51:40,602 INFO avg price drift: -0.680333241458232, std: 5.559505663415832
+2026-07-05 22:51:40,603 INFO fill counts by trader type: {'ArbTrader': 4254, 'InfoTrader': 5751, 'MoTrader': 256, 'SemiRanTrader': 10894}
+2026-07-05 22:51:40,604 INFO realized pnl_5 by trader type: {'ArbTrader': -2.8191894136212836, 'InfoTrader': -3.130568589100608, 'MoTrader': 6.8103052067288665, 'SemiRanTrader': 6.274269740660253})
+2026-07-05 22:51:40,605 INFO realized pnl_5 by regime: {'high_vol': 2.4503457136640354, 'informed_heavy': 2.3851960240082195, 'normal': 2.500792964364905}
+2026-07-05 22:52:33,065 INFO v2 Simulation 7:
+2026-07-05 22:52:33,065 INFO True Sharpe: 0.19987362528539687
+2026-07-05 22:52:33,065 INFO Final true PnL: 33022.50520754297
+2026-07-05 22:52:33,065 INFO max abs inventory: 79.0
+2026-07-05 22:52:33,066 INFO inventory std: 24.689971212056015
+2026-07-05 22:52:33,066 INFO avg price drift: 2.6663961078621936, std: 9.068992331887387
+2026-07-05 22:52:33,067 INFO fill counts by trader type: {'ArbTrader': 4127, 'InfoTrader': 5701, 'MoTrader': 1289, 'SemiRanTrader': 9909}
+2026-07-05 22:52:33,068 INFO realized pnl_5 by trader type: {'ArbTrader': -4.1931054345587215, 'InfoTrader': -3.3830482270710283, 'MoTrader': 9.851464320224027, 'SemiRanTrader': 7.298269957280842})
+2026-07-05 22:52:33,069 INFO realized pnl_5 by regime: {'informed_heavy': 2.6171208932050725, 'momentum': 2.2018980582692693, 'normal': 2.981594970519205}
+2026-07-05 22:53:25,095 INFO v2 Simulation 8:
+2026-07-05 22:53:25,095 INFO True Sharpe: 0.19665514421661393
+2026-07-05 22:53:25,096 INFO Final true PnL: 32750.416465697577
+2026-07-05 22:53:25,096 INFO max abs inventory: 72.0
+2026-07-05 22:53:25,096 INFO inventory std: 22.824519513253698
+2026-07-05 22:53:25,096 INFO avg price drift: -0.6515562266024213, std: 12.569897650705373
+2026-07-05 22:53:25,097 INFO fill counts by trader type: {'ArbTrader': 5404, 'InfoTrader': 5229, 'MoTrader': 6082, 'SemiRanTrader': 9106}
+2026-07-05 22:53:25,098 INFO realized pnl_5 by trader type: {'ArbTrader': -6.946191350356542, 'InfoTrader': -3.861701302570629, 'MoTrader': 8.603281925960419, 'SemiRanTrader': 6.662999226713592})
+2026-07-05 22:53:25,099 INFO realized pnl_5 by regime: {'high_vol': 2.4002765793321963, 'informed_heavy': 2.331284793114209, 'momentum': 2.8241635371144977, 'normal': 1.700143042134755}
+2026-07-05 22:54:16,852 INFO v2 Simulation 9:
+2026-07-05 22:54:16,852 INFO True Sharpe: 0.18098610220147454
+2026-07-05 22:54:16,852 INFO Final true PnL: 27650.2831532447
+2026-07-05 22:54:16,853 INFO max abs inventory: 68.0
+2026-07-05 22:54:16,853 INFO inventory std: 23.334034706463257
+2026-07-05 22:54:16,853 INFO avg price drift: 0.009252678416358594, std: 9.442356920624212
+2026-07-05 22:54:16,854 INFO fill counts by trader type: {'ArbTrader': 5321, 'InfoTrader': 4448, 'MoTrader': 3889, 'SemiRanTrader': 8975}
+2026-07-05 22:54:16,855 INFO realized pnl_5 by trader type: {'ArbTrader': -5.179614247046938, 'InfoTrader': -3.723453647780285, 'MoTrader': 7.519564920433566, 'SemiRanTrader': 6.889477925407741})
+2026-07-05 22:54:16,856 INFO realized pnl_5 by regime: {'high_vol': 2.972665366346381, 'informed_heavy': 2.2088683503923185, 'momentum': 2.715596743304399, 'normal': 3.2868198733250695}
+2026-07-05 22:55:09,042 INFO v2 Simulation 10:
+2026-07-05 22:55:09,042 INFO True Sharpe: 0.21902102314448016
+2026-07-05 22:55:09,042 INFO Final true PnL: 30977.995634402992
+2026-07-05 22:55:09,043 INFO max abs inventory: 42.0
+2026-07-05 22:55:09,043 INFO inventory std: 14.861253251162248
+2026-07-05 22:55:09,043 INFO avg price drift: 0.04927189001644556, std: 5.284185247434906
+2026-07-05 22:55:09,044 INFO fill counts by trader type: {'ArbTrader': 4142, 'InfoTrader': 6062, 'MoTrader': 237, 'SemiRanTrader': 11139}
+2026-07-05 22:55:09,045 INFO realized pnl_5 by trader type: {'ArbTrader': -2.4944647619810194, 'InfoTrader': -2.99563629195792, 'MoTrader': 5.51323669141399, 'SemiRanTrader': 5.956947793946743})
+2026-07-05 22:55:09,046 INFO realized pnl_5 by regime: {'high_vol': 2.286629765152395, 'informed_heavy': 2.1857521032335834, 'normal': 2.691933810610663}
+2026-07-08 00:04:16,242 INFO Episode simulation started.
+2026-07-08 00:07:31,508 INFO Episode simulation started.
+2026-07-08 00:10:43,351 INFO v2 Simulation 1:
+2026-07-08 00:10:43,351 INFO True Sharpe: 0.15784341831538454
+2026-07-08 00:10:43,352 INFO Final true PnL: 22043.486561086567
+2026-07-08 00:10:43,352 INFO max abs inventory: 50.0
+2026-07-08 00:10:43,353 INFO inventory std: 15.23223468446609
+2026-07-08 00:10:43,353 INFO avg price drift: 0.03047641803652149, std: 6.277648105559798
+2026-07-08 00:10:43,359 INFO fill counts by trader type: {'ArbTrader': 5141, 'InfoTrader': 4219, 'MoTrader': 440, 'SemiRanTrader': 9992}
+2026-07-08 00:10:43,362 INFO realized pnl_5 by trader type: {'ArbTrader': -3.359931073970466, 'InfoTrader': -3.387576529795336, 'MoTrader': 8.175283257909113, 'SemiRanTrader': 6.183758149013299})
+2026-07-08 00:12:56,784 INFO Episode simulation started.
+2026-07-08 00:14:04,903 INFO Episode simulation started.
+2026-07-08 00:17:26,352 INFO v2 Simulation 1:
+2026-07-08 00:17:26,352 INFO True Sharpe: 0.15784341831538454
+2026-07-08 00:17:26,353 INFO Final true PnL: 22043.486561086567
+2026-07-08 00:17:26,353 INFO max abs inventory: 50.0
+2026-07-08 00:17:26,353 INFO inventory std: 15.23223468446609
+2026-07-08 00:17:26,353 INFO avg price drift: 0.03047641803652149, std: 6.277648105559798
+2026-07-08 00:17:26,355 INFO fill counts by trader type: {'ArbTrader': 5141, 'InfoTrader': 4219, 'MoTrader': 440, 'SemiRanTrader': 9992}
+2026-07-08 00:17:26,357 INFO realized pnl_5 by trader type: {'ArbTrader': -3.359931073970466, 'InfoTrader': -3.387576529795336, 'MoTrader': 8.175283257909113, 'SemiRanTrader': 6.183758149013299})
+2026-07-08 00:17:26,358 INFO realized pnl_5 by regime: {'high_vol': 2.5717458231250006, 'informed_heavy': 2.474603209615959, 'momentum': 3.168258406935047, 'normal': 2.347769212014185}
+2026-07-08 00:18:53,990 INFO v2 Simulation 2:
+2026-07-08 00:18:53,991 INFO True Sharpe: 0.1891652088642195
+2026-07-08 00:18:53,991 INFO Final true PnL: 26922.50903534128
+2026-07-08 00:18:53,991 INFO max abs inventory: 80.0
+2026-07-08 00:18:53,991 INFO inventory std: 21.218565643963807
+2026-07-08 00:18:53,991 INFO avg price drift: 2.181223556800365, std: 9.720941181043429
+2026-07-08 00:18:53,992 INFO fill counts by trader type: {'ArbTrader': 5116, 'InfoTrader': 4720, 'MoTrader': 3201, 'SemiRanTrader': 9515}
+2026-07-08 00:18:53,993 INFO realized pnl_5 by trader type: {'ArbTrader': -5.178785617318961, 'InfoTrader': -3.424057937602231, 'MoTrader': 8.265138015435364, 'SemiRanTrader': 6.383434445102821})
+2026-07-08 00:18:53,995 INFO realized pnl_5 by regime: {'high_vol': 3.3550187282561055, 'informed_heavy': 2.322844736361718, 'momentum': 2.1024029155072643, 'normal': 2.3272209112132276}
+2026-07-08 00:20:24,404 INFO v2 Simulation 3:
+2026-07-08 00:20:24,404 INFO True Sharpe: 0.23058306899955483
+2026-07-08 00:20:24,404 INFO Final true PnL: 43667.089932526986
+2026-07-08 00:20:24,404 INFO max abs inventory: 76.0
+2026-07-08 00:20:24,404 INFO inventory std: 27.339286593121955
+2026-07-08 00:20:24,405 INFO avg price drift: 2.5771396888009557, std: 8.716991110543674
+2026-07-08 00:20:24,405 INFO fill counts by trader type: {'ArbTrader': 3899, 'InfoTrader': 6204, 'MoTrader': 1324, 'SemiRanTrader': 10599}
+2026-07-08 00:20:24,406 INFO realized pnl_5 by trader type: {'ArbTrader': -3.7124100101524684, 'InfoTrader': -3.344028666894786, 'MoTrader': 10.46587542175412, 'SemiRanTrader': 7.070081131485643})
+2026-07-08 00:20:24,408 INFO realized pnl_5 by regime: {'high_vol': 2.9638880427646925, 'informed_heavy': 2.5557474114727277, 'momentum': 2.966979215255431, 'normal': 2.050528854506478}
+2026-07-08 00:22:01,247 INFO v2 Simulation 4:
+2026-07-08 00:22:01,248 INFO True Sharpe: 0.16795997992721814
+2026-07-08 00:22:01,248 INFO Final true PnL: 22667.597080035484
+2026-07-08 00:22:01,248 INFO max abs inventory: 63.0
+2026-07-08 00:22:01,248 INFO inventory std: 16.842263741409777
+2026-07-08 00:22:01,248 INFO avg price drift: -0.25572819619347154, std: 8.730567585645057
+2026-07-08 00:22:01,249 INFO fill counts by trader type: {'ArbTrader': 4990, 'InfoTrader': 4772, 'MoTrader': 2926, 'SemiRanTrader': 9466}
+2026-07-08 00:22:01,250 INFO realized pnl_5 by trader type: {'ArbTrader': -4.655657919555148, 'InfoTrader': -3.5956847810549073, 'MoTrader': 8.378476613168923, 'SemiRanTrader': 5.932140715142948})
+2026-07-08 00:22:01,251 INFO realized pnl_5 by regime: {'high_vol': 2.4095663469292505, 'informed_heavy': 2.1603230300940632, 'momentum': 2.646783736034701, 'normal': 2.028270893477708}
+2026-07-08 00:23:27,955 INFO v2 Simulation 5:
+2026-07-08 00:23:27,955 INFO True Sharpe: 0.15078878565569223
+2026-07-08 00:23:27,956 INFO Final true PnL: 24397.831826633526
+2026-07-08 00:23:27,956 INFO max abs inventory: 66.0
+2026-07-08 00:23:27,956 INFO inventory std: 20.509907031757965
+2026-07-08 00:23:27,956 INFO avg price drift: -1.9184902572241103, std: 10.109305199859543
+2026-07-08 00:23:27,957 INFO fill counts by trader type: {'ArbTrader': 5350, 'InfoTrader': 4034, 'MoTrader': 3522, 'SemiRanTrader': 8535}
+2026-07-08 00:23:27,958 INFO realized pnl_5 by trader type: {'ArbTrader': -5.603330994214556, 'InfoTrader': -3.838681678842861, 'MoTrader': 8.502640214637738, 'SemiRanTrader': 6.9685019650371585})
+2026-07-08 00:23:27,959 INFO realized pnl_5 by regime: {'high_vol': 2.4137435034680395, 'informed_heavy': 2.788870263619044, 'momentum': 2.702454135739738, 'normal': 2.736902217099037}
+2026-07-08 00:24:55,227 INFO v2 Simulation 6:
+2026-07-08 00:24:55,228 INFO True Sharpe: 0.16878065252148958
+2026-07-08 00:24:55,228 INFO Final true PnL: 24677.416569391396
+2026-07-08 00:24:55,228 INFO max abs inventory: 65.0
+2026-07-08 00:24:55,228 INFO inventory std: 18.267570728642806
+2026-07-08 00:24:55,228 INFO avg price drift: 0.7117529591950656, std: 8.35326529592217
+2026-07-08 00:24:55,229 INFO fill counts by trader type: {'ArbTrader': 5220, 'InfoTrader': 4439, 'MoTrader': 2815, 'SemiRanTrader': 9365}
+2026-07-08 00:24:55,230 INFO realized pnl_5 by trader type: {'ArbTrader': -4.569585712460911, 'InfoTrader': -3.602812328777704, 'MoTrader': 8.57273352194866, 'SemiRanTrader': 6.306300408346436})
+2026-07-08 00:24:55,231 INFO realized pnl_5 by regime: {'high_vol': 2.050840094877379, 'informed_heavy': 2.288069473237435, 'momentum': 3.153892507786111, 'normal': 2.4475685686692654}
+2026-07-08 00:26:23,808 INFO v2 Simulation 7:
+2026-07-08 00:26:23,808 INFO True Sharpe: 0.18544691175877379
+2026-07-08 00:26:23,808 INFO Final true PnL: 33484.96578615878
+2026-07-08 00:26:23,808 INFO max abs inventory: 80.0
+2026-07-08 00:26:23,809 INFO inventory std: 28.40295771287413
+2026-07-08 00:26:23,809 INFO avg price drift: 2.7158061531632454, std: 14.326217942254107
+2026-07-08 00:26:23,809 INFO fill counts by trader type: {'ArbTrader': 4885, 'InfoTrader': 5159, 'MoTrader': 3762, 'SemiRanTrader': 8963}
+2026-07-08 00:26:23,811 INFO realized pnl_5 by trader type: {'ArbTrader': -7.18850848660085, 'InfoTrader': -3.845345253852077, 'MoTrader': 10.11163051945467, 'SemiRanTrader': 7.4126643516343025})
+2026-07-08 00:26:23,812 INFO realized pnl_5 by regime: {'high_vol': 2.285922695975436, 'informed_heavy': 2.920431073728498, 'momentum': 1.4238596150607805, 'normal': 2.21445167969986}
+2026-07-08 00:27:51,930 INFO v2 Simulation 8:
+2026-07-08 00:27:51,930 INFO True Sharpe: 0.17160756192035592
+2026-07-08 00:27:51,930 INFO Final true PnL: 27603.855686095034
+2026-07-08 00:27:51,931 INFO max abs inventory: 71.0
+2026-07-08 00:27:51,931 INFO inventory std: 25.049308334866144
+2026-07-08 00:27:51,931 INFO avg price drift: -0.8597179801878265, std: 12.382497081943814
+2026-07-08 00:27:51,932 INFO fill counts by trader type: {'ArbTrader': 4991, 'InfoTrader': 4952, 'MoTrader': 3509, 'SemiRanTrader': 9329}
+2026-07-08 00:27:51,933 INFO realized pnl_5 by trader type: {'ArbTrader': -6.5940010653788095, 'InfoTrader': -4.078378490138814, 'MoTrader': 10.359509280643483, 'SemiRanTrader': 6.795514792203552})
+2026-07-08 00:27:51,934 INFO realized pnl_5 by regime: {'high_vol': 2.693551627685116, 'informed_heavy': 2.323911665490673, 'momentum': 2.6891862965217586, 'normal': 2.478183768574205}
+2026-07-08 00:29:19,989 INFO v2 Simulation 9:
+2026-07-08 00:29:19,989 INFO True Sharpe: 0.14893918536786327
+2026-07-08 00:29:19,990 INFO Final true PnL: 21591.261389058593
+2026-07-08 00:29:19,990 INFO max abs inventory: 78.0
+2026-07-08 00:29:19,990 INFO inventory std: 18.377847835121905
+2026-07-08 00:29:19,990 INFO avg price drift: 0.2543391216596027, std: 9.9268973822175
+2026-07-08 00:29:19,991 INFO fill counts by trader type: {'ArbTrader': 5227, 'InfoTrader': 4220, 'MoTrader': 1835, 'SemiRanTrader': 9444}
+2026-07-08 00:29:19,992 INFO realized pnl_5 by trader type: {'ArbTrader': -4.626323714225602, 'InfoTrader': -3.835420034465195, 'MoTrader': 8.510391772079869, 'SemiRanTrader': 6.427998637671533})
+2026-07-08 00:29:19,993 INFO realized pnl_5 by regime: {'high_vol': 2.2901334439836964, 'informed_heavy': 2.6413405986656704, 'momentum': 1.917261077339647, 'normal': 2.527621489475107}
+2026-07-08 00:30:47,840 INFO v2 Simulation 10:
+2026-07-08 00:30:47,840 INFO True Sharpe: 0.14715253258747807
+2026-07-08 00:30:47,840 INFO Final true PnL: 17486.850221063374
+2026-07-08 00:30:47,840 INFO max abs inventory: 40.0
+2026-07-08 00:30:47,841 INFO inventory std: 11.407601893557812
+2026-07-08 00:30:47,841 INFO avg price drift: -0.1356412752146981, std: 6.138140952750946
+2026-07-08 00:30:47,842 INFO fill counts by trader type: {'ArbTrader': 5025, 'InfoTrader': 4079, 'MoTrader': 223, 'SemiRanTrader': 10005}
+2026-07-08 00:30:47,843 INFO realized pnl_5 by trader type: {'ArbTrader': -3.469249463503665, 'InfoTrader': -3.7286016908998665, 'MoTrader': 7.337378245557902, 'SemiRanTrader': 5.910411975234767})
+2026-07-08 00:30:47,844 INFO realized pnl_5 by regime: {'high_vol': 2.2747149856832682, 'informed_heavy': 1.8646541236578653, 'normal': 2.4554718125749293}
+2026-07-08 00:32:16,553 INFO v2 Simulation 11:
+2026-07-08 00:32:16,554 INFO True Sharpe: 0.21221386017335908
+2026-07-08 00:32:16,554 INFO Final true PnL: 28815.58061181642
+2026-07-08 00:32:16,554 INFO max abs inventory: 38.0
+2026-07-08 00:32:16,554 INFO inventory std: 13.273616734329758
+2026-07-08 00:32:16,554 INFO avg price drift: 0.5630768315974894, std: 5.798044492751245
+2026-07-08 00:32:16,555 INFO fill counts by trader type: {'ArbTrader': 4347, 'InfoTrader': 5361, 'MoTrader': 233, 'SemiRanTrader': 10734}
+2026-07-08 00:32:16,556 INFO realized pnl_5 by trader type: {'ArbTrader': -2.860029341989495, 'InfoTrader': -3.144159532044676, 'MoTrader': 6.615949486467117, 'SemiRanTrader': 6.041136182432139})
+2026-07-08 00:32:16,557 INFO realized pnl_5 by regime: {'high_vol': 2.791769378219474, 'informed_heavy': 2.150021047122606, 'normal': 2.52230766705749}
+2026-07-08 00:33:48,277 INFO v2 Simulation 12:
+2026-07-08 00:33:48,278 INFO True Sharpe: 0.21480571471713727
+2026-07-08 00:33:48,278 INFO Final true PnL: 29196.383429971494
+2026-07-08 00:33:48,278 INFO max abs inventory: 65.0
+2026-07-08 00:33:48,278 INFO inventory std: 13.596631912354766
+2026-07-08 00:33:48,278 INFO avg price drift: -0.7580556473093519, std: 6.491568245426969
+2026-07-08 00:33:48,279 INFO fill counts by trader type: {'ArbTrader': 4289, 'InfoTrader': 6036, 'MoTrader': 893, 'SemiRanTrader': 10934}
+2026-07-08 00:33:48,280 INFO realized pnl_5 by trader type: {'ArbTrader': -3.281622865016772, 'InfoTrader': -2.9997153193998396, 'MoTrader': 9.024803142659447, 'SemiRanTrader': 5.860221284780737})
+2026-07-08 00:33:48,282 INFO realized pnl_5 by regime: {'high_vol': 2.24039376585543, 'informed_heavy': 2.117403160846638, 'momentum': 3.6222080684311453, 'normal': 2.1044166388251275}
+2026-07-08 00:35:20,774 INFO v2 Simulation 13:
+2026-07-08 00:35:20,775 INFO True Sharpe: 0.20965758047245503
+2026-07-08 00:35:20,775 INFO Final true PnL: 30682.7414368452
+2026-07-08 00:35:20,775 INFO max abs inventory: 64.0
+2026-07-08 00:35:20,775 INFO inventory std: 17.60680433082976
+2026-07-08 00:35:20,775 INFO avg price drift: 0.04868205281215064, std: 7.1900730847064205
+2026-07-08 00:35:20,776 INFO fill counts by trader type: {'ArbTrader': 4498, 'InfoTrader': 5751, 'MoTrader': 1997, 'SemiRanTrader': 10402}
+2026-07-08 00:35:20,777 INFO realized pnl_5 by trader type: {'ArbTrader': -3.7103697161429037, 'InfoTrader': -3.0855465054452655, 'MoTrader': 8.063577153048865, 'SemiRanTrader': 6.156850042464025})
+2026-07-08 00:35:20,779 INFO realized pnl_5 by regime: {'high_vol': 2.3747933947857356, 'informed_heavy': 2.301362692250251, 'momentum': 3.020434987446235, 'normal': 2.5279300578342694}
+2026-07-08 00:36:53,108 INFO v2 Simulation 14:
+2026-07-08 00:36:53,108 INFO True Sharpe: 0.17007450827536416
+2026-07-08 00:36:53,109 INFO Final true PnL: 33225.532919680816
+2026-07-08 00:36:53,109 INFO max abs inventory: 81.0
+2026-07-08 00:36:53,109 INFO inventory std: 34.20878929680916
+2026-07-08 00:36:53,109 INFO avg price drift: -6.607127249997641, std: 15.670634108978701
+2026-07-08 00:36:53,110 INFO fill counts by trader type: {'ArbTrader': 4859, 'InfoTrader': 4137, 'MoTrader': 4357, 'SemiRanTrader': 7902}
+2026-07-08 00:36:53,112 INFO realized pnl_5 by trader type: {'ArbTrader': -8.089020980949288, 'InfoTrader': -4.717217740957589, 'MoTrader': 9.637778956227361, 'SemiRanTrader': 8.159233644283548})
+2026-07-08 00:36:53,114 INFO realized pnl_5 by regime: {'high_vol': 2.285257887426017, 'informed_heavy': 2.9864688537472066, 'momentum': 1.5873030021716448, 'normal': 2.949124805596173}
+2026-07-08 00:38:29,449 INFO v2 Simulation 15:
+2026-07-08 00:38:29,450 INFO True Sharpe: 0.21303943248021348
+2026-07-08 00:38:29,450 INFO Final true PnL: 46284.80683482965
+2026-07-08 00:38:29,450 INFO max abs inventory: 71.0
+2026-07-08 00:38:29,450 INFO inventory std: 21.239142472395248
+2026-07-08 00:38:29,451 INFO avg price drift: 2.1146533731086863, std: 6.34024225560724
+2026-07-08 00:38:29,451 INFO fill counts by trader type: {'ArbTrader': 4038, 'InfoTrader': 5875, 'MoTrader': 510, 'SemiRanTrader': 10347}
+2026-07-08 00:38:29,453 INFO realized pnl_5 by trader type: {'ArbTrader': -2.7794095710002598, 'InfoTrader': -3.128955503828849, 'MoTrader': 6.513809658888429, 'SemiRanTrader': 8.044508414589195})
+2026-07-08 00:38:29,454 INFO realized pnl_5 by regime: {'high_vol': 2.1893618837357693, 'informed_heavy': 3.4293848154091213, 'momentum': 2.3815231606044973, 'normal': 2.610511763801441}
+2026-07-08 00:40:16,079 INFO v2 Simulation 16:
+2026-07-08 00:40:16,080 INFO True Sharpe: 0.2088377841247749
+2026-07-08 00:40:16,080 INFO Final true PnL: 35829.861585792765
+2026-07-08 00:40:16,080 INFO max abs inventory: 62.0
+2026-07-08 00:40:16,081 INFO inventory std: 18.84047820937898
+2026-07-08 00:40:16,081 INFO avg price drift: -0.5012521719557699, std: 6.974109300150478
+2026-07-08 00:40:16,082 INFO fill counts by trader type: {'ArbTrader': 4381, 'InfoTrader': 5558, 'MoTrader': 1589, 'SemiRanTrader': 10384}
+2026-07-08 00:40:16,083 INFO realized pnl_5 by trader type: {'ArbTrader': -3.5209213933693073, 'InfoTrader': -3.1130227640732886, 'MoTrader': 8.123614774984429, 'SemiRanTrader': 6.671376627964261})
+2026-07-08 00:40:16,084 INFO realized pnl_5 by regime: {'high_vol': 2.3432883387472057, 'informed_heavy': 2.7415475017960986, 'momentum': 2.9211162006011553, 'normal': 2.1722859755250097}
+2026-07-08 00:41:51,716 INFO v2 Simulation 17:
+2026-07-08 00:41:51,716 INFO True Sharpe: 0.13843216841322525
+2026-07-08 00:41:51,716 INFO Final true PnL: 19152.979571113974
+2026-07-08 00:41:51,717 INFO max abs inventory: 64.0
+2026-07-08 00:41:51,717 INFO inventory std: 15.17436458326837
+2026-07-08 00:41:51,717 INFO avg price drift: 1.81066357480142, std: 8.274622710465442
+2026-07-08 00:41:51,718 INFO fill counts by trader type: {'ArbTrader': 5732, 'InfoTrader': 3421, 'MoTrader': 2226, 'SemiRanTrader': 9159}
+2026-07-08 00:41:51,719 INFO realized pnl_5 by trader type: {'ArbTrader': -4.734009845086191, 'InfoTrader': -4.396297009069351, 'MoTrader': 8.643713170147763, 'SemiRanTrader': 6.151515308160082})
+2026-07-08 00:41:51,720 INFO realized pnl_5 by regime: {'high_vol': 2.2724060559057584, 'informed_heavy': 2.356467881466051, 'momentum': 2.9677264492000517, 'normal': 2.3963584292572153}
+2026-07-08 00:43:24,382 INFO v2 Simulation 18:
+2026-07-08 00:43:24,382 INFO True Sharpe: 0.1065272058825276
+2026-07-08 00:43:24,383 INFO Final true PnL: 16633.504461978242
+2026-07-08 00:43:24,383 INFO max abs inventory: 51.0
+2026-07-08 00:43:24,383 INFO inventory std: 18.592200663919463
+2026-07-08 00:43:24,383 INFO avg price drift: -0.6844865868334048, std: 7.158700196591278
+2026-07-08 00:43:24,384 INFO fill counts by trader type: {'ArbTrader': 5430, 'InfoTrader': 3402, 'MoTrader': 323, 'SemiRanTrader': 9339}
+2026-07-08 00:43:24,386 INFO realized pnl_5 by trader type: {'ArbTrader': -3.909901386891814, 'InfoTrader': -4.6691248679023145, 'MoTrader': 8.330706872710097, 'SemiRanTrader': 6.613016995365542})
+2026-07-08 00:43:24,387 INFO realized pnl_5 by regime: {'high_vol': 2.6562197335285616, 'informed_heavy': 1.6616829599630702, 'momentum': 5.319890811327359, 'normal': 2.4335159359224923}
+2026-07-08 00:45:16,273 INFO v2 Simulation 19:
+2026-07-08 00:45:16,274 INFO True Sharpe: 0.16623520151409846
+2026-07-08 00:45:16,274 INFO Final true PnL: 28440.9514430376
+2026-07-08 00:45:16,274 INFO max abs inventory: 80.0
+2026-07-08 00:45:16,275 INFO inventory std: 22.15524633187357
+2026-07-08 00:45:16,275 INFO avg price drift: -0.8918274165135351, std: 11.875438755771274
+2026-07-08 00:45:16,276 INFO fill counts by trader type: {'ArbTrader': 5400, 'InfoTrader': 4254, 'MoTrader': 4367, 'SemiRanTrader': 8770}
+2026-07-08 00:45:16,278 INFO realized pnl_5 by trader type: {'ArbTrader': -6.620222018619303, 'InfoTrader': -4.354603387501869, 'MoTrader': 8.989012252812106, 'SemiRanTrader': 6.741899196674183})
+2026-07-08 00:45:16,280 INFO realized pnl_5 by regime: {'high_vol': 2.444027433619947, 'informed_heavy': 2.44013149469509, 'momentum': 2.401895484030179, 'normal': 2.7832733982976614}
+2026-07-08 00:47:14,703 INFO v2 Simulation 20:
+2026-07-08 00:47:14,703 INFO True Sharpe: 0.21613923040341199
+2026-07-08 00:47:14,704 INFO Final true PnL: 39977.88930920689
+2026-07-08 00:47:14,704 INFO max abs inventory: 76.0
+2026-07-08 00:47:14,704 INFO inventory std: 25.523512763912787
+2026-07-08 00:47:14,704 INFO avg price drift: 3.688897183746242, std: 12.612147750401903
+2026-07-08 00:47:14,705 INFO fill counts by trader type: {'ArbTrader': 4303, 'InfoTrader': 6030, 'MoTrader': 3565, 'SemiRanTrader': 9512}
+2026-07-08 00:47:14,708 INFO realized pnl_5 by trader type: {'ArbTrader': -6.560953721316019, 'InfoTrader': -3.4619382225231705, 'MoTrader': 9.962904007250705, 'SemiRanTrader': 7.389546581420187})
+2026-07-08 00:47:14,710 INFO realized pnl_5 by regime: {'high_vol': 3.1414875533977504, 'informed_heavy': 2.770485162191993, 'momentum': 2.216662845736823}
+2026-07-09 21:52:07,206 INFO Episode simulation started.
+2026-07-09 21:53:46,716 INFO v2 Simulation 21:
+2026-07-09 21:53:46,717 INFO True Sharpe: 0.1478833073247402
+2026-07-09 21:53:46,717 INFO Final true PnL: 20188.898078378974
+2026-07-09 21:53:46,717 INFO max abs inventory: 81.0
+2026-07-09 21:53:46,718 INFO inventory std: 30.83884982800313
+2026-07-09 21:53:46,718 INFO avg price drift: -16.389106537382432, std: 26.667586642623043
+2026-07-09 21:53:46,723 INFO fill counts by trader type: {'ArbTrader': 6164, 'InfoTrader': 3662, 'MoTrader': 10960, 'SemiRanTrader': 5841}
+2026-07-09 21:53:46,725 INFO realized pnl_5 by trader type: {'ArbTrader': -19.704572102784255, 'InfoTrader': -7.726327233561003, 'MoTrader': 10.463128667609178, 'SemiRanTrader': 7.173002460594543})
+2026-07-09 21:53:46,726 INFO realized pnl_5 by regime: {'informed_heavy': 2.0971651920572594, 'momentum': -0.3849156753250401}
+2026-07-09 21:55:12,077 INFO v2 Simulation 22:
+2026-07-09 21:55:12,078 INFO True Sharpe: 0.17939277485405078
+2026-07-09 21:55:12,078 INFO Final true PnL: 25568.195231829683
+2026-07-09 21:55:12,078 INFO max abs inventory: 46.0
+2026-07-09 21:55:12,078 INFO inventory std: 15.09289397548212
+2026-07-09 21:55:12,078 INFO avg price drift: -0.2004397900224821, std: 5.802045049715045
+2026-07-09 21:55:12,079 INFO fill counts by trader type: {'ArbTrader': 4558, 'InfoTrader': 5354, 'MoTrader': 256, 'SemiRanTrader': 10648}
+2026-07-09 21:55:12,080 INFO realized pnl_5 by trader type: {'ArbTrader': -2.982488903541665, 'InfoTrader': -3.3200779446239728, 'MoTrader': 7.356309254211244, 'SemiRanTrader': 6.085088587086056})
+2026-07-09 21:55:12,082 INFO realized pnl_5 by regime: {'high_vol': 2.501378641228207, 'informed_heavy': 2.1781787715444945, 'normal': 2.5012210815254807}
+2026-07-09 21:56:41,008 INFO v2 Simulation 23:
+2026-07-09 21:56:41,009 INFO True Sharpe: 0.21959122916059778
+2026-07-09 21:56:41,009 INFO Final true PnL: 32950.92143182692
+2026-07-09 21:56:41,009 INFO max abs inventory: 69.0
+2026-07-09 21:56:41,009 INFO inventory std: 17.22362491157104
+2026-07-09 21:56:41,009 INFO avg price drift: -0.5760486279641069, std: 7.623395523415661
+2026-07-09 21:56:41,010 INFO fill counts by trader type: {'ArbTrader': 4346, 'InfoTrader': 6420, 'MoTrader': 2409, 'SemiRanTrader': 10639}
+2026-07-09 21:56:41,011 INFO realized pnl_5 by trader type: {'ArbTrader': -3.8704275280800666, 'InfoTrader': -3.1812960693155317, 'MoTrader': 8.448660085700938, 'SemiRanTrader': 6.060181864240952})
+2026-07-09 21:56:41,013 INFO realized pnl_5 by regime: {'high_vol': 2.132627968901541, 'informed_heavy': 2.188059868071819, 'momentum': 2.9771027667626586, 'normal': 2.206362972410744}
+2026-07-09 21:58:04,922 INFO v2 Simulation 24:
+2026-07-09 21:58:04,923 INFO True Sharpe: 0.16106280060640554
+2026-07-09 21:58:04,923 INFO Final true PnL: 23297.61836281969
+2026-07-09 21:58:04,923 INFO max abs inventory: 61.0
+2026-07-09 21:58:04,923 INFO inventory std: 15.631854670894135
+2026-07-09 21:58:04,923 INFO avg price drift: -0.3434017761189094, std: 7.121565070462398
+2026-07-09 21:58:04,924 INFO fill counts by trader type: {'ArbTrader': 4670, 'InfoTrader': 4854, 'MoTrader': 756, 'SemiRanTrader': 10167}
+2026-07-09 21:58:04,925 INFO realized pnl_5 by trader type: {'ArbTrader': -3.7180737048290236, 'InfoTrader': -3.578602159789108, 'MoTrader': 9.848642408744979, 'SemiRanTrader': 6.0849761329300485})
+2026-07-09 21:58:04,926 INFO realized pnl_5 by regime: {'high_vol': 2.4556635981521833, 'informed_heavy': 2.2516689687863507, 'momentum': 1.9944824194699065, 'normal': 2.376354007215699}
+2026-07-09 21:59:31,130 INFO v2 Simulation 25:
+2026-07-09 21:59:31,131 INFO True Sharpe: 0.18847798084468198
+2026-07-09 21:59:31,131 INFO Final true PnL: 28199.515105515064
+2026-07-09 21:59:31,131 INFO max abs inventory: 80.0
+2026-07-09 21:59:31,131 INFO inventory std: 21.94567020521188
+2026-07-09 21:59:31,131 INFO avg price drift: 3.143731873211669, std: 13.006604009008827
+2026-07-09 21:59:31,132 INFO fill counts by trader type: {'ArbTrader': 5145, 'InfoTrader': 4986, 'MoTrader': 4673, 'SemiRanTrader': 9181}
+2026-07-09 21:59:31,134 INFO realized pnl_5 by trader type: {'ArbTrader': -7.202894042310121, 'InfoTrader': -4.0311472584234584, 'MoTrader': 9.71545637678449, 'SemiRanTrader': 6.434523654178659})
+2026-07-09 21:59:31,135 INFO realized pnl_5 by regime: {'high_vol': 2.248412162011875, 'informed_heavy': 2.2869332959197846, 'momentum': 2.6327952508603714, 'normal': 2.462755863153197}
+2026-07-09 22:00:57,353 INFO v2 Simulation 26:
+2026-07-09 22:00:57,353 INFO True Sharpe: 0.19930636319607492
+2026-07-09 22:00:57,353 INFO Final true PnL: 29645.818245618982
+2026-07-09 22:00:57,353 INFO max abs inventory: 46.0
+2026-07-09 22:00:57,354 INFO inventory std: 14.133543010024004
+2026-07-09 22:00:57,354 INFO avg price drift: -0.680333241458232, std: 5.559505663415832
+2026-07-09 22:00:57,355 INFO fill counts by trader type: {'ArbTrader': 4254, 'InfoTrader': 5751, 'MoTrader': 256, 'SemiRanTrader': 10894}
+2026-07-09 22:00:57,356 INFO realized pnl_5 by trader type: {'ArbTrader': -2.8191894136212836, 'InfoTrader': -3.130568589100608, 'MoTrader': 6.8103052067288665, 'SemiRanTrader': 6.274269740660253})
+2026-07-09 22:00:57,357 INFO realized pnl_5 by regime: {'high_vol': 2.4503457136640354, 'informed_heavy': 2.3851960240082195, 'normal': 2.500792964364905}
+2026-07-09 22:02:23,589 INFO v2 Simulation 27:
+2026-07-09 22:02:23,589 INFO True Sharpe: 0.19987362528539687
+2026-07-09 22:02:23,589 INFO Final true PnL: 33022.50520754297
+2026-07-09 22:02:23,589 INFO max abs inventory: 79.0
+2026-07-09 22:02:23,590 INFO inventory std: 24.689971212056015
+2026-07-09 22:02:23,590 INFO avg price drift: 2.6663961078621936, std: 9.068992331887387
+2026-07-09 22:02:23,591 INFO fill counts by trader type: {'ArbTrader': 4127, 'InfoTrader': 5701, 'MoTrader': 1289, 'SemiRanTrader': 9909}
+2026-07-09 22:02:23,592 INFO realized pnl_5 by trader type: {'ArbTrader': -4.1931054345587215, 'InfoTrader': -3.3830482270710283, 'MoTrader': 9.851464320224027, 'SemiRanTrader': 7.298269957280842})
+2026-07-09 22:02:23,593 INFO realized pnl_5 by regime: {'informed_heavy': 2.6171208932050725, 'momentum': 2.2018980582692693, 'normal': 2.981594970519205}
+2026-07-09 22:03:51,690 INFO v2 Simulation 28:
+2026-07-09 22:03:51,690 INFO True Sharpe: 0.19665514421661393
+2026-07-09 22:03:51,690 INFO Final true PnL: 32750.416465697577
+2026-07-09 22:03:51,691 INFO max abs inventory: 72.0
+2026-07-09 22:03:51,691 INFO inventory std: 22.824519513253698
+2026-07-09 22:03:51,691 INFO avg price drift: -0.6515562266024213, std: 12.569897650705373
+2026-07-09 22:03:51,692 INFO fill counts by trader type: {'ArbTrader': 5404, 'InfoTrader': 5229, 'MoTrader': 6082, 'SemiRanTrader': 9106}
+2026-07-09 22:03:51,693 INFO realized pnl_5 by trader type: {'ArbTrader': -6.946191350356542, 'InfoTrader': -3.861701302570629, 'MoTrader': 8.603281925960419, 'SemiRanTrader': 6.662999226713592})
+2026-07-09 22:03:51,694 INFO realized pnl_5 by regime: {'high_vol': 2.4002765793321963, 'informed_heavy': 2.331284793114209, 'momentum': 2.8241635371144977, 'normal': 1.700143042134755}
+2026-07-09 22:05:16,074 INFO v2 Simulation 29:
+2026-07-09 22:05:16,074 INFO True Sharpe: 0.18098610220147454
+2026-07-09 22:05:16,075 INFO Final true PnL: 27650.2831532447
+2026-07-09 22:05:16,075 INFO max abs inventory: 68.0
+2026-07-09 22:05:16,075 INFO inventory std: 23.334034706463257
+2026-07-09 22:05:16,075 INFO avg price drift: 0.009252678416358594, std: 9.442356920624212
+2026-07-09 22:05:16,076 INFO fill counts by trader type: {'ArbTrader': 5321, 'InfoTrader': 4448, 'MoTrader': 3889, 'SemiRanTrader': 8975}
+2026-07-09 22:05:16,077 INFO realized pnl_5 by trader type: {'ArbTrader': -5.179614247046938, 'InfoTrader': -3.723453647780285, 'MoTrader': 7.519564920433566, 'SemiRanTrader': 6.889477925407741})
+2026-07-09 22:05:16,078 INFO realized pnl_5 by regime: {'high_vol': 2.972665366346381, 'informed_heavy': 2.2088683503923185, 'momentum': 2.715596743304399, 'normal': 3.2868198733250695}
+2026-07-09 22:06:44,004 INFO v2 Simulation 30:
+2026-07-09 22:06:44,005 INFO True Sharpe: 0.21902102314448016
+2026-07-09 22:06:44,005 INFO Final true PnL: 30977.995634402992
+2026-07-09 22:06:44,005 INFO max abs inventory: 42.0
+2026-07-09 22:06:44,005 INFO inventory std: 14.861253251162248
+2026-07-09 22:06:44,005 INFO avg price drift: 0.04927189001644556, std: 5.284185247434906
+2026-07-09 22:06:44,006 INFO fill counts by trader type: {'ArbTrader': 4142, 'InfoTrader': 6062, 'MoTrader': 237, 'SemiRanTrader': 11139}
+2026-07-09 22:06:44,007 INFO realized pnl_5 by trader type: {'ArbTrader': -2.4944647619810194, 'InfoTrader': -2.99563629195792, 'MoTrader': 5.51323669141399, 'SemiRanTrader': 5.956947793946743})
+2026-07-09 22:06:44,009 INFO realized pnl_5 by regime: {'high_vol': 2.286629765152395, 'informed_heavy': 2.1857521032335834, 'normal': 2.691933810610663}
