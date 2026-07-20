@@ -47,10 +47,6 @@ This repository contains a market-making simulation framework with agent-based t
   - Loads `episode_summary.csv`.
   - Compares model performance across metrics such as final PnL, sharpe ratios, inventory behavior, and price drift.
 
-- `tests/test_v2.py`
-  - Contains a test case for `MarketMakerV2` behavior.
-  - Note: the test currently references a `book_pressure()` method that is not implemented in `MarketMakerV2`.
-
 ## How to use
 
 1. Install dependencies, including pandas, numpy, and scikit-learn.
